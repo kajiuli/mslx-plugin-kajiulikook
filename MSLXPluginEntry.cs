@@ -14,14 +14,16 @@ public class MSLXPluginEntry : IPlugin
     public static MSLXPluginEntry Instance { get; private set; } = null!;
 
     public BotRuntime? Runtime { get; private set; }
+    public ServerHub? Hub => _hub;
     private ServerHub? _hub;
     private MessageRouter? _router;
+    private Scheduler? _scheduler;
     private IServiceProvider? _sp;
 
     public string Id => "mslx-plugin-kajiuli-kook";
     public string Name => "Kajiuli KOOK 互通";
-    public string Description => "把 KOOK 频道和 MSLX 里的服务器接起来：开服停服通知、聊天互通、跨服执行命令、KOOK 账号绑定、爱发电领奖，全部在插件里跑，不用再单开面板和 Node 进程。";
-    public string Version => "1.1.0";
+    public string Description => "把 KOOK 频道和 MSLX 里的服务器接起来：开服停服通知、聊天互通、跨服执行命令、KOOK 账号绑定、定时播报与日志告警，全部在插件里跑，不用再单开面板和 Node 进程。";
+    public string Version => "1.2.0";
     public string Icon => "icon.png";
     public string MinSDKVersion => "1.8.0";
     public string Developer => "kajiuli";
@@ -57,6 +59,9 @@ public class MSLXPluginEntry : IPlugin
             _hub.Attach();
             _hub.StartPolling();
 
+            _scheduler ??= new Scheduler(Runtime, _hub);
+            _scheduler.Start();
+
             foreach (var line in SdkServices.Trace) Runtime.Log("info", "服务探测 " + line);
             if (!SdkServices.Ready)
             {
@@ -85,6 +90,7 @@ public class MSLXPluginEntry : IPlugin
     {
         try
         {
+            _scheduler?.Stop();
             _hub?.StopPolling();
             Runtime?.Gateway?.StopAsync().Wait(3000);
             Runtime?.Log("info", "Kajiuli KOOK 插件已卸载");

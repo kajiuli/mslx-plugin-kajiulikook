@@ -284,6 +284,47 @@ public class KookController : ControllerBase
         }
     }
 
+    // ---------- 面板管理动作 ----------
+
+    public class ActionRequest
+    {
+        public int InstanceId { get; set; }
+        public string? Action { get; set; }
+        public string? A { get; set; }
+        public string? B { get; set; }
+        public string? C { get; set; }
+    }
+
+    [HttpGet("actions")]
+    public IActionResult Actions() => Json(AdminActions.Catalog.Select(x => new { key = x.Key, label = x.Label, group = x.Group }));
+
+    [HttpPost("action")]
+    public async Task<IActionResult> RunAction([FromBody] ActionRequest req)
+    {
+        var rt = Rt;
+        var hub = MSLXPluginEntry.Instance?.Hub;
+        if (rt == null || hub == null) return Fail("插件还没加载完");
+        var action = (req?.Action ?? "").Trim();
+        if (!AdminActions.Exists(action)) return Fail($"不认识的动作：{action}");
+        if (req!.InstanceId <= 0) return Fail("先选一台服务器");
+        if (!hub.IsRunning(req.InstanceId)) return Fail("这台服没在运行，先开服再操作");
+
+        string cmd;
+        try
+        {
+            cmd = AdminActions.Build(action, req.A, req.B, req.C);
+        }
+        catch (ArgumentException ex)
+        {
+            return Fail(ex.Message);
+        }
+
+        var r = await hub.SendCommandWithOutputAsync(req.InstanceId, cmd, AdminActions.WaitMs(action));
+        if (!r.ok) return Fail("命令没发出去（控制台没接上？）");
+        rt.Log("info", $"面板执行 /{cmd}（实例 {req.InstanceId}）");
+        return Json(new { command = "/" + cmd, output = r.output, silent = r.timeout });
+    }
+
     [HttpGet("bindings")]
     public IActionResult Bindings()
     {

@@ -269,6 +269,7 @@ public class ServerHub
 
         var cfg = _rt.Settings.Current.FindServer(instanceId);
         if (cfg == null) return;
+        Scheduler.CheckAlert(_rt, cfg, line);
         var rt = _rt.RuntimeOf(instanceId, cfg.Name);
 
         var m = JoinRx.Match(line);

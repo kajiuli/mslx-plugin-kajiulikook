@@ -1,0 +1,146 @@
+/* ===== 暗色模式（跟随宿主 html[theme-mode=dark]，不参与 scoped，避免选择器被改坏） ===== */
+[theme-mode='dark'] .mslx-page{
+  --brand:#4f9bff;--brand-light:#1e2b40;--surface:#1b2230;--page:#141a24;
+  --text:#e6edf6;--muted:#93a6bf;--line:#2c374a;
+  color:var(--text);
+  background:linear-gradient(180deg,#182233,#141a24 320px);
+}
+[theme-mode='dark'] .mslx-page h1,[theme-mode='dark'] .mslx-page h2,[theme-mode='dark'] .mslx-page h3,[theme-mode='dark'] .mslx-page h4{color:#e6edf6}
+[theme-mode='dark'] .mslx-page small,[theme-mode='dark'] .mslx-page p{color:var(--muted)}
+[theme-mode='dark'] .mslx-page code{background:#22304a;color:#8dc0ff}
+
+/* 顶部横幅 */
+[theme-mode='dark'] .mslx-page .hero{background:linear-gradient(125deg,#1c2637,#1b2230 58%,#182b44);box-shadow:0 12px 32px rgba(0,0,0,.35)}
+[theme-mode='dark'] .mslx-page .hero::before{background:#22406b;opacity:.45}
+[theme-mode='dark'] .mslx-page .hero::after{background:#1b2c46}
+[theme-mode='dark'] .mslx-page .hero h1{color:#f2f7ff}
+[theme-mode='dark'] .mslx-page .hero p{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .eyebrow{color:#6fb0ff}
+
+/* 按钮 */
+[theme-mode='dark'] .mslx-page .button.primary{background:#2f6fd0;color:#fff;box-shadow:0 8px 18px rgba(0,0,0,.35)}
+[theme-mode='dark'] .mslx-page .button.primary:hover:not(:disabled){background:#3b82f6}
+[theme-mode='dark'] .mslx-page .button.ghost{background:#1b2230;border-color:#2c374a;color:#dbe6f4}
+[theme-mode='dark'] .mslx-page .button.ghost:hover:not(:disabled){border-color:#4f9bff;color:#6fb0ff}
+
+/* 概览指标 */
+[theme-mode='dark'] .mslx-page .metrics article{background:#1b2230;border-color:#2c374a;box-shadow:none}
+[theme-mode='dark'] .mslx-page .metrics article::after{background:#21314a}
+[theme-mode='dark'] .mslx-page .metrics span,[theme-mode='dark'] .mslx-page .metrics small{color:var(--muted)}
+[theme-mode='dark'] .mslx-page .metrics strong{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .metrics .warning strong{color:#ffb26b}
+
+/* 分区切换 */
+[theme-mode='dark'] .mslx-page .section-tabs{background:#1b2230;border-color:#2c374a}
+[theme-mode='dark'] .mslx-page .section-tabs button{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .section-tabs button.active,[theme-mode='dark'] .mslx-page .panel-tabs button.active{background:#1e2b40;color:#6fb0ff}
+[theme-mode='dark'] .mslx-page .section-tabs b{background:#1e2b40;color:#6fb0ff}
+
+/* 卡片通用 */
+[theme-mode='dark'] .mslx-page .design-card,[theme-mode='dark'] .mslx-page .instance-rail,[theme-mode='dark'] .mslx-page .instance-panel,
+[theme-mode='dark'] .mslx-page .single-panel,[theme-mode='dark'] .mslx-page .file-column,[theme-mode='dark'] .mslx-page .code-tools,
+[theme-mode='dark'] .mslx-page .code-card,[theme-mode='dark'] .mslx-page .directory-card,[theme-mode='dark'] .mslx-page .modal,
+[theme-mode='dark'] .mslx-page .guide-grid article,[theme-mode='dark'] .mslx-page .source-card{
+  background:#1b2230;border-color:#2c374a;box-shadow:none;
+}
+
+/* 实例列表 */
+[theme-mode='dark'] .mslx-page .rail-title span{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .icon-button{background:#1b2230;border-color:#2c374a;color:#93a6bf}
+[theme-mode='dark'] .mslx-page .instance-button{color:#dbe6f4}
+[theme-mode='dark'] .mslx-page .instance-button:hover{background:#22304a}
+[theme-mode='dark'] .mslx-page .instance-button.active{background:#1e2b40}
+[theme-mode='dark'] .mslx-page .instance-button i{color:#6b7f96}
+
+/* 实例详情头与步骤条 */
+[theme-mode='dark'] .mslx-page .instance-head{border-bottom-color:#26313f}
+[theme-mode='dark'] .mslx-page .head-line h2{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .instance-head p{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .release-badge strong{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .status-pill.stopped{background:#123528;color:#5fdc9f}
+[theme-mode='dark'] .mslx-page .status-pill.running{background:#3a1b20;color:#ff8d96}
+[theme-mode='dark'] .mslx-page .flow{background:#161d2a}
+[theme-mode='dark'] .mslx-page .flow span{color:#8fa3bb}
+[theme-mode='dark'] .mslx-page .flow span.done{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .flow span b{border-color:#2c374a;background:#1b2230;color:#8fa3bb}
+[theme-mode='dark'] .mslx-page .flow i{background:#2c374a}
+[theme-mode='dark'] .mslx-page .panel-tabs{border-bottom-color:#26313f}
+[theme-mode='dark'] .mslx-page .panel-tabs button{color:#93a6bf}
+
+/* 表单 */
+[theme-mode='dark'] .mslx-page .form-grid input,[theme-mode='dark'] .mslx-page .form-grid select,
+[theme-mode='dark'] .mslx-page .list-tools input,[theme-mode='dark'] .mslx-page .side-select,
+[theme-mode='dark'] .mslx-page .code-tools input,[theme-mode='dark'] .mslx-page .code-tools select,
+[theme-mode='dark'] .mslx-page .modal input,[theme-mode='dark'] .mslx-page .modal select{
+  background:#141a24;border-color:#2c374a;color:#e6edf6;
+}
+[theme-mode='dark'] .mslx-page .form-grid input::placeholder,[theme-mode='dark'] .mslx-page .list-tools input::placeholder,
+[theme-mode='dark'] .mslx-page .modal input::placeholder,[theme-mode='dark'] .mslx-page .code-tools input::placeholder{color:#5f7288}
+[theme-mode='dark'] .mslx-page .action-row{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .unsaved{color:#ffb26b}
+[theme-mode='dark'] .mslx-page .notice{background:#1e2b40;color:#9cc4ff;border-color:#2c374a}
+[theme-mode='dark'] .mslx-page .notice.warning{background:#332c17;border-color:#4a4222;color:#ffd979}
+
+/* Mod 分类双列表 */
+[theme-mode='dark'] .mslx-page .file-summary{background:#161d2a;color:#93a6bf}
+[theme-mode='dark'] .mslx-page .file-summary b{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .file-column>header{background:#182231;border-bottom-color:#26313f}
+[theme-mode='dark'] .mslx-page .sync-column>header{background:#1e2b40}
+[theme-mode='dark'] .mslx-page .sync-column>header>span{background:#22344f;color:#8dc0ff}
+[theme-mode='dark'] .mslx-page .file-item{background:#1f2837;border-color:#2b3747}
+[theme-mode='dark'] .mslx-page .file-item:hover{background:#243247;border-color:#3a4c63}
+[theme-mode='dark'] .mslx-page .file-item.pending{background:#2e2a1c;border-color:#4a4222}
+[theme-mode='dark'] .mslx-page .file-main strong{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .file-main small,[theme-mode='dark'] .mslx-page .file-main p{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .pending-tag{background:#4a4222;color:#ffd979}
+[theme-mode='dark'] .mslx-page .server-tag{background:#232f40;color:#9fb3c9}
+[theme-mode='dark'] .mslx-page .list-tools button,[theme-mode='dark'] .mslx-page .file-actions button,[theme-mode='dark'] .mslx-page .move-back{background:#1b2230;border-color:#2c374a;color:#8dc0ff}
+[theme-mode='dark'] .mslx-page .batch-bar{background:#1e2b40;border-color:#2c374a;color:#dbe6f4}
+[theme-mode='dark'] .mslx-page .batch-bar button{background:#1b2230;border-color:#2c374a;color:#8dc0ff}
+[theme-mode='dark'] .mslx-page .sticky-actions{background:linear-gradient(180deg,rgba(20,26,36,.55),#141a24);border-color:#2c374a;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+
+/* 目录选择 */
+[theme-mode='dark'] .mslx-page .directory-card.active{background:#1e2b40;border-color:#2f6fd0}
+[theme-mode='dark'] .mslx-page .directory-icon{background:#141a24;color:#93a6bf}
+[theme-mode='dark'] .mslx-page .directory-card.active .directory-icon{background:#22304a;color:#6fb0ff;box-shadow:none}
+[theme-mode='dark'] .mslx-page .directory-title strong{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .directory-description,[theme-mode='dark'] .mslx-page .directory-files{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .directory-state{background:#141a24;color:#93a6bf}
+[theme-mode='dark'] .mslx-page .directory-card.active .directory-state{background:#22304a;color:#6fb0ff}
+[theme-mode='dark'] .mslx-page .directory-hint{background:#161d2a;border-color:#2c374a}
+[theme-mode='dark'] .mslx-page .directory-hint p,[theme-mode='dark'] .mslx-page .directory-hint>span{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .directory-total strong{color:#6fb0ff}
+
+/* 同步码 */
+[theme-mode='dark'] .mslx-page .code-tools span{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .code-card .code-icon{background:#22304a;color:#6fb0ff}
+[theme-mode='dark'] .mslx-page .code-name strong{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .code-name .enabled{background:#123528;color:#5fdc9f}
+[theme-mode='dark'] .mslx-page .code-name .disabled{background:#2a3242;color:#93a6bf}
+[theme-mode='dark'] .mslx-page .code-card p{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .code-card small{color:#6b7f96}
+[theme-mode='dark'] .mslx-page .edit-button{background:#1e2b40;border-color:#2c374a;color:#6fb0ff}
+[theme-mode='dark'] .mslx-page .danger-button{background:#33202a;border-color:#5a3040;color:#ff8d96}
+[theme-mode='dark'] .mslx-page .delete-button{background:#1b2230;border-color:#2c374a;color:#9fb3c9}
+
+/* 指引页 */
+[theme-mode='dark'] .mslx-page .guide-grid article{background:linear-gradient(145deg,#1b2230,#161d2a)}
+[theme-mode='dark'] .mslx-page .guide-grid h3{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .guide-grid p{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .source-card{background:linear-gradient(120deg,#1b2230,#182b44)}
+[theme-mode='dark'] .mslx-page .source-card span,[theme-mode='dark'] .mslx-page .source-card small{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .source-card strong{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .source-card .button.primary{background:#2f6fd0;color:#fff}
+
+/* 弹窗 */
+[theme-mode='dark'] .mslx-page .modal-backdrop{background:rgba(6,10,16,.66)}
+[theme-mode='dark'] .mslx-page .modal h2{color:#e6edf6}
+[theme-mode='dark'] .mslx-page .modal p{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .modal-close{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .modal .check span{color:#dbe6f4}
+[theme-mode='dark'] .mslx-page .raw-code{background:#22304a;border-color:#3a4c63;color:#cfe2ff}
+[theme-mode='dark'] .mslx-page .success-modal .success-mark{background:#2f6fd0;color:#fff}
+
+/* 空状态 */
+[theme-mode='dark'] .mslx-page .empty{color:#93a6bf}
+[theme-mode='dark'] .mslx-page .empty.large{border-color:#2c374a}

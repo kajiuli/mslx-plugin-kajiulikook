@@ -21,7 +21,7 @@ public class MSLXPluginEntry : IPlugin
     public string Id => "mslx-plugin-kajiuli-kook";
     public string Name => "Kajiuli KOOK 互通";
     public string Description => "把 KOOK 频道和 MSLX 里的服务器接起来：开服停服通知、聊天互通、跨服执行命令、KOOK 账号绑定、爱发电领奖，全部在插件里跑，不用再单开面板和 Node 进程。";
-    public string Version => "1.0.8";
+    public string Version => "1.0.9";
     public string Icon => "icon.png";
     public string MinSDKVersion => "1.8.0";
     public string Developer => "kajiuli";

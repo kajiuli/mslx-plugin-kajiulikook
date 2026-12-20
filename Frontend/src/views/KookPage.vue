@@ -6,7 +6,7 @@ const API = '/api/plugin/mslx-plugin-kajiuli-kook/kook';
 
 // 每次改前端都要同步这里 + csproj + MSLXPluginEntry.cs + pluginEntry.ts，
 // 页面上显示出来，方便一眼确认浏览器加载的是不是新包。
-const APP_VERSION = '1.0.8';
+const APP_VERSION = '1.0.9';
 
 // 配置必须给一份完整的空结构：模板里直接读 cfg.kook.xxx / cfg.servers，
 // 初值若是 null，首屏渲染就会抛 TypeError，整个页面变黑

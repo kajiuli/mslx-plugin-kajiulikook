@@ -126,7 +126,7 @@ public class KookController : ControllerBase
             var gid = string.IsNullOrWhiteSpace(guildId) ? rt.Settings.Current.Kook.GuildId : guildId;
             var data = await rt.Api.ChannelsAsync(gid);
             var items = data["items"] as JArray ?? new JArray();
-            return Ok(items.Select(c => new
+            return Json(items.Select(c => new
             {
                 id = c["id"]?.Value<string>() ?? "",
                 name = c["name"]?.Value<string>() ?? "",
@@ -148,7 +148,7 @@ public class KookController : ControllerBase
         {
             var data = await rt.Api.GuildsAsync();
             var items = data["items"] as JArray ?? new JArray();
-            return Ok(items.Select(g => new
+            return Json(items.Select(g => new
             {
                 id = g["id"]?.Value<string>() ?? "",
                 name = g["name"]?.Value<string>() ?? ""
@@ -248,7 +248,7 @@ public class KookController : ControllerBase
     {
         var rt = Rt;
         if (rt == null) return Fail("插件还没加载完");
-        return Ok(rt.Tail(count, after));
+        return Json(rt.Tail(count, after));
     }
 
     public class TestRequest

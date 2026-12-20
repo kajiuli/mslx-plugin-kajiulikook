@@ -12,7 +12,7 @@ import './style.css';
 // 所以每次改前端都必须同时改这里的 version，否则浏览器会继续用缓存的旧包。
 export const pluginConfig = {
   name: 'KajiuliKookPlugin',
-  version: '1.0.8',
+  version: '1.0.9',
 
   routes: [
     {

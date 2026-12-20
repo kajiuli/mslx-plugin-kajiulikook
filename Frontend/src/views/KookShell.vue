@@ -21,7 +21,7 @@ function detail(e: any) {
 <template>
   <div class="kook-shell">
     <div v-if="err" class="kook-crash">
-      <div class="kook-crash-title">KOOK 面板渲染出错（v1.0.8）</div>
+      <div class="kook-crash-title">KOOK 面板渲染出错（v1.0.9）</div>
       <div class="kook-crash-tip">把下面这段发给我就能定位：</div>
       <pre class="kook-crash-body">{{ detail(err) }}</pre>
     </div>

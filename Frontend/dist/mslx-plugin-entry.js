@@ -1,4 +1,4 @@
-(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode(`.card-head[data-v-0386d47c]{display:inline-flex;align-items:baseline;gap:8px}.ver[data-v-0386d47c]{font-size:11px;font-weight:400;color:var(--td-text-color-placeholder, #9aa7b5);letter-spacing:.02em}.kook-page[data-v-0386d47c]{--td-brand-color: #2a6fd6;--td-brand-color-hover: #1f5bb5;--td-brand-color-active: #17488f;--td-brand-color-focus: #e3f1ff;--td-brand-color-light: #e3f1ff;--td-brand-color-disabled: #a9bfd4;--td-text-color-primary: #14304d;--td-text-color-secondary: #5f7c99;--td-bg-color-container: #ffffff;--td-bg-color-page: #f7fbff;--td-component-border: #dce8f5;--td-component-stroke: #dce8f5;--td-radius-default: 10px;--td-radius-medium: 12px;position:relative;display:flex;flex-direction:column;gap:14px;padding:6px 4px 12px;color:#14304d;font-family:Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif}.kook-page[data-v-0386d47c]:before{content:"";position:absolute;right:-90px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 32% 32%,#f2f8ff,#c6e4ff);opacity:.6;pointer-events:none;z-index:0}.block[data-v-0386d47c]{position:relative;z-index:1;background:#fff;border:1px solid #dce8f5;border-radius:16px;box-shadow:0 8px 24px #2a6fd612;overflow:hidden}.block[data-v-0386d47c] .t-card__header{border-bottom:none;padding-bottom:2px}.block[data-v-0386d47c] .t-card__title{position:relative;padding-left:13px;font-weight:700;font-size:16px;color:#14304d}.block[data-v-0386d47c] .t-card__title:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:4px;height:17px;border-radius:2px;background:#2a6fd6}.block[data-v-0386d47c] .t-card__body{padding-top:10px}.row[data-v-0386d47c]{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}.spacer[data-v-0386d47c]{flex:1}.grid2[data-v-0386d47c]{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 18px;margin-top:8px}.grid3[data-v-0386d47c]{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 18px;margin:8px 0}.field[data-v-0386d47c]{display:flex;flex-direction:column;gap:5px}.field label[data-v-0386d47c]{font-size:12px;color:#5f7c99;letter-spacing:.2px}.muted[data-v-0386d47c]{color:#5f7c99}.small[data-v-0386d47c]{font-size:12px}.err[data-v-0386d47c]{color:#c0392b;font-size:12px}.pill[data-v-0386d47c]{display:inline-flex;align-items:center;gap:5px;padding:3px 12px;border-radius:999px;font-size:12px;font-weight:600;line-height:20px;background:#e3f1ff;color:#2a6fd6}.pill[data-v-0386d47c]:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}.pill.online[data-v-0386d47c]{background:#e3f1ff;color:#2a6fd6}.pill.connecting[data-v-0386d47c]{background:#ffefb0;color:#8a6d1f}.pill.error[data-v-0386d47c]{background:#ffe8e6;color:#c0392b}.pill.off[data-v-0386d47c]{background:#eef3f8;color:#5f7c99}.pill.count[data-v-0386d47c]{background:#f2f8ff;color:#2a6fd6}.srv[data-v-0386d47c]{border:1px solid #e3f1ff;border-radius:12px;padding:12px 14px;margin:12px 0;background:linear-gradient(100deg,#f2f8ff,#fff 62%)}.srv-head[data-v-0386d47c]{margin-top:0}.card-style[data-v-0386d47c]{margin-top:12px}.logs[data-v-0386d47c]{max-height:330px;overflow:auto;font-family:ui-monospace,Cascadia Mono,Consolas,monospace;font-size:12px;line-height:1.75;background:#f2f8ff;border:1px solid #e3f1ff;border-radius:12px;padding:10px 12px;color:#14304d}.logline.warn[data-v-0386d47c]{color:#8a6d1f}.logline.error[data-v-0386d47c]{color:#c0392b}.clock[data-v-0386d47c]{color:#a9bfd4;margin-right:6px}.block[data-v-0386d47c] .t-button--theme-primary{border-radius:999px;box-shadow:0 4px 12px #2a6fd638}.block[data-v-0386d47c] .t-button--variant-outline{border-radius:999px;border-color:#a9bfd4;color:#2a6fd6}.block[data-v-0386d47c] .t-input,.block[data-v-0386d47c] .t-select,.block[data-v-0386d47c] .t-input-number{border-radius:10px}.block[data-v-0386d47c] .t-input:hover,.block[data-v-0386d47c] .t-select:hover{border-color:#a9bfd4}.block[data-v-0386d47c] .t-input--focused,.block[data-v-0386d47c] .t-is-focused{border-color:#2a6fd6;box-shadow:0 0 0 2px #e3f1ff}.block[data-v-0386d47c]{display:block}.h\\[\\'x-user-token\\'\\][data-v-0386d47c]{height:"x-user-token"}.outline[data-v-0386d47c]{outline-style:solid}.kook-shell[data-v-a7a0ea5a]{padding:2px}.kook-crash[data-v-a7a0ea5a]{border:1px solid #ffd4cf;background:#fff6f5;border-radius:12px;padding:16px 18px;color:#8a2b20;font-family:Microsoft YaHei,PingFang SC,sans-serif}.kook-crash-title[data-v-a7a0ea5a]{font-weight:700;font-size:15px;margin-bottom:6px}.kook-crash-tip[data-v-a7a0ea5a]{font-size:12px;color:#a35a51;margin-bottom:10px}.kook-crash-body[data-v-a7a0ea5a]{margin:0;padding:10px 12px;background:#fff;border:1px solid #ffe2df;border-radius:8px;font-size:12px;line-height:1.6;white-space:pre-wrap;word-break:break-all;max-height:320px;overflow:auto}`)),document.head.appendChild(a)}}catch(d){console.error("vite-plugin-css-injected-by-js",d)}})();
+(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode(`.mslx-page[data-v-b231ce93]{--brand: #2a6fd6;--brand-light: #e3f1ff;--surface: #ffffff;--page: #f7fbff;--text: #14304d;--muted: #5f7c99;--line: #c9dff5;position:relative;display:flex;flex-direction:column;gap:14px;padding:6px 4px 12px;color:var(--text);font-family:Microsoft YaHei,PingFang SC,Hiragino Sans GB,sans-serif}.card-head[data-v-b231ce93]{display:inline-flex;align-items:baseline;gap:8px}.ver[data-v-b231ce93]{font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.02em}.block[data-v-b231ce93]{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px #2a6fd612;overflow:hidden}.block[data-v-b231ce93] .t-card__header{border-bottom:none;padding-bottom:2px}.block[data-v-b231ce93] .t-card__title{position:relative;padding-left:13px;font-weight:700;font-size:16px;color:var(--text)}.block[data-v-b231ce93] .t-card__title:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:4px;height:17px;border-radius:2px;background:var(--brand)}.block[data-v-b231ce93] .t-card__body{padding-top:10px}.row[data-v-b231ce93]{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}.spacer[data-v-b231ce93]{flex:1}.grid2[data-v-b231ce93]{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 18px;margin-top:8px}.grid3[data-v-b231ce93]{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 18px;margin:8px 0}.field[data-v-b231ce93]{display:flex;flex-direction:column;gap:5px}.field label[data-v-b231ce93]{font-size:12px;color:var(--muted);letter-spacing:.2px}.muted[data-v-b231ce93]{color:var(--muted)}.small[data-v-b231ce93]{font-size:12px}.err[data-v-b231ce93]{color:#c0392b;font-size:12px}.pill[data-v-b231ce93]{display:inline-flex;align-items:center;gap:5px;padding:3px 12px;border-radius:999px;font-size:12px;font-weight:600;line-height:20px;background:var(--brand-light);color:var(--brand)}.pill[data-v-b231ce93]:before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}.pill.online[data-v-b231ce93]{background:var(--brand-light);color:var(--brand)}.pill.connecting[data-v-b231ce93]{background:#ffefb0;color:#8a6d1f}.pill.error[data-v-b231ce93]{background:#ffe8e6;color:#c0392b}.pill.off[data-v-b231ce93]{background:var(--page);color:var(--muted)}.pill.count[data-v-b231ce93]{background:var(--brand-light);color:var(--brand)}.srv[data-v-b231ce93]{border:1px solid var(--brand-light);border-radius:12px;padding:12px 14px;margin:12px 0;background:linear-gradient(100deg,var(--page) 0%,var(--surface) 62%)}.srv-head[data-v-b231ce93]{margin-top:0}.card-style[data-v-b231ce93]{margin-top:12px}.logs[data-v-b231ce93]{max-height:330px;overflow:auto;font-family:ui-monospace,Cascadia Mono,Consolas,monospace;font-size:12px;line-height:1.75;background:var(--page);border:1px solid var(--brand-light);border-radius:12px;padding:10px 12px;color:var(--text)}.logline.warn[data-v-b231ce93]{color:#8a6d1f}.logline.error[data-v-b231ce93]{color:#c0392b}.clock[data-v-b231ce93]{color:var(--muted);margin-right:6px}.block[data-v-b231ce93] .t-button--theme-primary{border-radius:999px;box-shadow:0 4px 12px #2a6fd638}.block[data-v-b231ce93] .t-button--variant-outline{border-radius:999px;border-color:var(--line);color:var(--brand)}.block[data-v-b231ce93] .t-input,.block[data-v-b231ce93] .t-select,.block[data-v-b231ce93] .t-input-number{border-radius:10px}.block[data-v-b231ce93] .t-input:hover,.block[data-v-b231ce93] .t-select:hover{border-color:var(--line)}.block[data-v-b231ce93] .t-input--focused,.block[data-v-b231ce93] .t-is-focused{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-light)}[theme-mode=dark] .mslx-page{--brand: #4f9bff;--brand-light: #1e2b40;--surface: #1b2230;--page: #141a24;--text: #e6edf6;--muted: #93a6bf;--line: #2c374a;color:var(--text)}[theme-mode=dark] .mslx-page .block{background:var(--surface);border-color:var(--line);box-shadow:0 8px 24px #00000059}[theme-mode=dark] .mslx-page .block .t-card__title{color:var(--text)}[theme-mode=dark] .mslx-page .field label,[theme-mode=dark] .mslx-page .muted,[theme-mode=dark] .mslx-page .clock{color:var(--muted)}[theme-mode=dark] .mslx-page .srv{background:linear-gradient(100deg,#161d2a 0%,var(--surface) 62%);border-color:var(--line)}[theme-mode=dark] .mslx-page .logs{background:var(--page);border-color:var(--line);color:var(--text)}[theme-mode=dark] .mslx-page .pill.online,[theme-mode=dark] .mslx-page .pill.count{background:var(--brand-light);color:#6fb0ff}[theme-mode=dark] .mslx-page .pill.off{background:var(--page);color:var(--muted)}[theme-mode=dark] .mslx-page .pill.connecting{background:#332c17;color:#ffd979}[theme-mode=dark] .mslx-page .pill.error{background:#3a1b20;color:#ff8d96}[theme-mode=dark] .mslx-page .t-input__inner,[theme-mode=dark] .mslx-page .t-select__single,[theme-mode=dark] .mslx-page .t-input-number__wrap{background:var(--page);border-color:var(--line);color:var(--text)}[theme-mode=dark] .mslx-page .t-input__placeholder,[theme-mode=dark] .mslx-page .t-select__placeholder{color:#5f7288}[theme-mode=dark] .mslx-page .t-button--variant-outline{border-color:var(--line);color:#6fb0ff}[theme-mode=dark] .mslx-page .t-checkbox__label,[theme-mode=dark] .mslx-page .t-radio__label{color:var(--text)}.absolute[data-v-b231ce93]{position:absolute}.relative[data-v-b231ce93]{position:relative}.grid[data-v-b231ce93]{display:grid}.block[data-v-b231ce93]{display:block}.hidden[data-v-b231ce93]{display:none}.h\\[\\'x-user-token\\'\\][data-v-b231ce93]{height:"x-user-token"}.flex[data-v-b231ce93]{display:flex}.inline-flex[data-v-b231ce93]{display:inline-flex}.flex-wrap[data-v-b231ce93]{flex-wrap:wrap}.transform[data-v-b231ce93]{transform:translate(var(--un-translate-x)) translateY(var(--un-translate-y)) translateZ(var(--un-translate-z)) rotate(var(--un-rotate)) rotateX(var(--un-rotate-x)) rotateY(var(--un-rotate-y)) rotate(var(--un-rotate-z)) skew(var(--un-skew-x)) skewY(var(--un-skew-y)) scaleX(var(--un-scale-x)) scaleY(var(--un-scale-y)) scaleZ(var(--un-scale-z))}.border[data-v-b231ce93]{border-width:1px}.outline[data-v-b231ce93]{outline-style:solid}.kook-shell[data-v-3b0f4103]{--surface: #ffffff;--page: #f7fbff;--text: #14304d;--muted: #5f7c99;--line: #c9dff5;--danger: #c0392b;padding:2px}.kook-crash[data-v-3b0f4103]{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:16px 18px;color:var(--text);font-family:Microsoft YaHei,PingFang SC,sans-serif}.kook-crash-title[data-v-3b0f4103]{font-weight:700;font-size:15px;margin-bottom:6px;color:var(--danger)}.kook-crash-tip[data-v-3b0f4103]{font-size:12px;color:var(--muted);margin-bottom:10px}.kook-crash-body[data-v-3b0f4103]{margin:0;padding:10px 12px;background:var(--page);border:1px solid var(--line);border-radius:8px;font-size:12px;line-height:1.6;white-space:pre-wrap;word-break:break-all;max-height:320px;overflow:auto}[theme-mode=dark] .kook-shell{--surface: #1b2230;--page: #141a24;--text: #e6edf6;--muted: #93a6bf;--line: #2c374a;--danger: #ff8d96}.break-all[data-v-3b0f4103]{word-break:break-all}.border[data-v-3b0f4103]{border-width:1px}`)),document.head.appendChild(a)}}catch(e){console.error("vite-plugin-css-injected-by-js",e)}})();
 var C, U;
 function z() {
   return U || (U = 1, C = Vue), C;
@@ -8,7 +8,7 @@ function q() {
   return I || (I = 1, x = TDesign), x;
 }
 var a = q();
-const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PURE__ */ e.defineComponent({
+const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.8", $ = /* @__PURE__ */ e.defineComponent({
   __name: "KookPage",
   setup(k) {
     function i() {
@@ -48,7 +48,7 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
         servers: Array.isArray(l.servers) ? l.servers : []
       };
     }
-    const d = e.ref(!1), c = e.ref({ kook: {}, stats: {}, servers: [] }), r = e.ref(i()), y = e.ref([]), w = e.ref([]), p = e.ref([]), v = e.ref(""), f = e.ref(""), E = e.ref(0);
+    const d = e.ref(!1), c = e.ref({ kook: {}, stats: {}, servers: [] }), r = e.ref(i()), y = e.ref([]), w = e.ref([]), p = e.ref([]), f = e.ref(""), v = e.ref(""), E = e.ref(0);
     let V = null;
     function S() {
       const l = { "Content-Type": "application/json" };
@@ -93,7 +93,7 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
           u("/config"),
           u("/instances")
         ]);
-        c.value = { kook: {}, stats: {}, servers: [], ...l || {} }, r.value = m(o?.config), y.value = Array.isArray(t) ? t : [], f.value = (r.value.kook.ownerIds || []).join(",");
+        c.value = { kook: {}, stats: {}, servers: [], ...l || {} }, r.value = m(o?.config), y.value = Array.isArray(t) ? t : [], v.value = (r.value.kook.ownerIds || []).join(",");
       } catch (l) {
         a.MessagePlugin.error(l.message);
       }
@@ -134,10 +134,10 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
       if (r.value) {
         d.value = !0;
         try {
-          r.value.kook.ownerIds = f.value.split(/[,，\s]+/).map((o) => o.trim()).filter(Boolean), await u("/config", {
+          r.value.kook.ownerIds = v.value.split(/[,，\s]+/).map((o) => o.trim()).filter(Boolean), await u("/config", {
             method: "POST",
-            body: JSON.stringify({ config: r.value, token: v.value, restartGateway: l })
-          }), v.value = "", a.MessagePlugin.success("已保存"), await h(), await N();
+            body: JSON.stringify({ config: r.value, token: f.value, restartGateway: l })
+          }), f.value = "", a.MessagePlugin.success("已保存"), await h(), await N();
         } catch (o) {
           a.MessagePlugin.error(o.message);
         } finally {
@@ -180,7 +180,7 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
       }, 3e3);
     }), e.onUnmounted(() => {
       V && clearInterval(V);
-    }), (l, o) => (e.openBlock(), e.createElementBlock("div", { class: "kook-page" }, [
+    }), (l, o) => (e.openBlock(), e.createElementBlock("div", { class: "mslx-page" }, [
       e.createVNode(e.unref(a.Card), {
         bordered: !0,
         class: "block"
@@ -235,8 +235,8 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
             e.createElementVNode("div", { class: "field" }, [
               e.createElementVNode("label", null, "机器人 Token"),
               e.createVNode(e.unref(a.Input), {
-                modelValue: v.value,
-                "onUpdate:modelValue": o[0] || (o[0] = (t) => v.value = t),
+                modelValue: f.value,
+                "onUpdate:modelValue": o[0] || (o[0] = (t) => f.value = t),
                 placeholder: c.value.kook?.hasToken ? "已配置 " + (c.value.kook.tokenMask || "") + "，留空表示不改" : "粘贴 KOOK 机器人 Token"
               }, null, 8, ["modelValue", "placeholder"])
             ]),
@@ -251,8 +251,8 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
             e.createElementVNode("div", { class: "field" }, [
               e.createElementVNode("label", null, "服主 KOOK ID（逗号分隔，留空不锁权限）"),
               e.createVNode(e.unref(a.Input), {
-                modelValue: f.value,
-                "onUpdate:modelValue": o[2] || (o[2] = (t) => f.value = t),
+                modelValue: v.value,
+                "onUpdate:modelValue": o[2] || (o[2] = (t) => v.value = t),
                 placeholder: "用户 ID，多个用逗号分隔"
               }, null, 8, ["modelValue"])
             ]),
@@ -606,7 +606,7 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
   for (const [d, c] of i)
     m[d] = c;
   return m;
-}, L = /* @__PURE__ */ T($, [["__scopeId", "data-v-0386d47c"]]), G = /* @__PURE__ */ e.defineComponent({
+}, L = /* @__PURE__ */ T($, [["__scopeId", "data-v-b231ce93"]]), G = /* @__PURE__ */ e.defineComponent({
   __name: "KookShell",
   setup(k) {
     const i = e.ref(null);
@@ -620,27 +620,27 @@ const R = "/api/plugin/mslx-plugin-kajiuli-kook/kook", A = "1.0.7", $ = /* @__PU
         key: 0,
         class: "kook-crash"
       }, [
-        e.createElementVNode("div", { class: "kook-crash-title" }, "KOOK 面板渲染出错（v1.0.7）"),
+        e.createElementVNode("div", { class: "kook-crash-title" }, "KOOK 面板渲染出错（v1.0.8）"),
         e.createElementVNode("div", { class: "kook-crash-tip" }, "把下面这段发给我就能定位："),
         e.createElementVNode("pre", { class: "kook-crash-body" }, e.toDisplayString(m(i.value)), 1)
       ])) : (e.openBlock(), e.createBlock(L, { key: 1 }))
     ]));
   }
-}), H = /* @__PURE__ */ T(G, [["__scopeId", "data-v-a7a0ea5a"]]), X = {
+}), H = /* @__PURE__ */ T(G, [["__scopeId", "data-v-3b0f4103"]]), X = {
   name: "KajiuliKookPlugin",
-  version: "1.0.7",
+  version: "1.0.8",
   routes: [
     {
       path: "/kajiuli-kook",
       name: "KajiuliKookBase",
       component: "HOST_LAYOUT",
-      meta: { title: "KOOK 互通", icon: "chat", hidden: !0, roleCode: ["admin", "user"] },
+      meta: { title: "KOOK Bot", icon: "chat", hidden: !0, roleCode: ["admin", "user"] },
       children: [
         {
           path: "",
           name: "KajiuliKook",
           component: H,
-          meta: { title: "KOOK 互通", icon: "chat", hidden: !0, roleCode: ["admin", "user"] }
+          meta: { title: "KOOK Bot", icon: "chat", hidden: !0, roleCode: ["admin", "user"] }
         }
       ]
     }

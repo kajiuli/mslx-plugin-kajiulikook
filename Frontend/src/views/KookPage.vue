@@ -6,7 +6,7 @@ const API = '/api/plugin/mslx-plugin-kajiuli-kook/kook';
 
 // 每次改前端都要同步这里 + csproj + MSLXPluginEntry.cs + pluginEntry.ts，
 // 页面上显示出来，方便一眼确认浏览器加载的是不是新包。
-const APP_VERSION = '1.0.7';
+const APP_VERSION = '1.0.8';
 
 // 配置必须给一份完整的空结构：模板里直接读 cfg.kook.xxx / cfg.servers，
 // 初值若是 null，首屏渲染就会抛 TypeError，整个页面变黑
@@ -216,7 +216,7 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
 </script>
 
 <template>
-  <div class="kook-page">
+  <div class="mslx-page">
     <Card :bordered="true" class="block">
       <template #title>
         <span class="card-head">KOOK 连接<span class="ver">v{{ APP_VERSION }}</span></span>
@@ -351,61 +351,32 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
 </template>
 
 <style scoped>
-.card-head {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 8px;
-}
-.ver {
-  font-size: 11px;
-  font-weight: 400;
-  color: var(--td-text-color-placeholder, #9aa7b5);
-  letter-spacing: 0.02em;
-}
-/* ===== 主题：kajiuli 专用模板（白底 + 蓝系 #2A6FD6 / #14304D / #E3F1FF） ===== */
-.kook-page {
-  --td-brand-color: #2a6fd6;
-  --td-brand-color-hover: #1f5bb5;
-  --td-brand-color-active: #17488f;
-  --td-brand-color-focus: #e3f1ff;
-  --td-brand-color-light: #e3f1ff;
-  --td-brand-color-disabled: #a9bfd4;
-  --td-text-color-primary: #14304d;
-  --td-text-color-secondary: #5f7c99;
-  --td-bg-color-container: #ffffff;
-  --td-bg-color-page: #f7fbff;
-  --td-component-border: #dce8f5;
-  --td-component-stroke: #dce8f5;
-  --td-radius-default: 10px;
-  --td-radius-medium: 12px;
+/* ===== 主题变量（与 kajiuli 模板一致；暗色由独立非 scoped 块覆盖） ===== */
+.mslx-page {
+  --brand: #2a6fd6;
+  --brand-light: #e3f1ff;
+  --surface: #ffffff;
+  --page: #f7fbff;
+  --text: #14304d;
+  --muted: #5f7c99;
+  --line: #c9dff5;
   position: relative;
   display: flex;
   flex-direction: column;
   gap: 14px;
   padding: 6px 4px 12px;
-  color: #14304d;
+  color: var(--text);
   font-family: 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
 }
-/* 右上角淡蓝装饰圆（模板里的标志性元素） */
-.kook-page::before {
-  content: '';
-  position: absolute;
-  right: -90px;
-  top: -70px;
-  width: 280px;
-  height: 280px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 32% 32%, #f2f8ff, #c6e4ff);
-  opacity: 0.6;
-  pointer-events: none;
-  z-index: 0;
-}
 
+.card-head { display: inline-flex; align-items: baseline; gap: 8px; }
+.ver { font-size: 11px; font-weight: 400; color: var(--muted); letter-spacing: 0.02em; }
+
+/* 卡片块 */
 .block {
   position: relative;
-  z-index: 1;
-  background: #ffffff;
-  border: 1px solid #dce8f5;
+  background: var(--surface);
+  border: 1px solid var(--line);
   border-radius: 16px;
   box-shadow: 0 8px 24px rgba(42, 111, 214, 0.07);
   overflow: hidden;
@@ -416,7 +387,7 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
   padding-left: 13px;
   font-weight: 700;
   font-size: 16px;
-  color: #14304d;
+  color: var(--text);
 }
 .block :deep(.t-card__title)::before {
   content: '';
@@ -427,7 +398,7 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
   width: 4px;
   height: 17px;
   border-radius: 2px;
-  background: #2a6fd6;
+  background: var(--brand);
 }
 .block :deep(.t-card__body) { padding-top: 10px; }
 
@@ -436,12 +407,12 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 18px; margin-top: 8px; }
 .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 18px; margin: 8px 0; }
 .field { display: flex; flex-direction: column; gap: 5px; }
-.field label { font-size: 12px; color: #5f7c99; letter-spacing: 0.2px; }
-.muted { color: #5f7c99; }
+.field label { font-size: 12px; color: var(--muted); letter-spacing: 0.2px; }
+.muted { color: var(--muted); }
 .small { font-size: 12px; }
 .err { color: #c0392b; font-size: 12px; }
 
-/* 胶囊标签，同模板里的蓝色标签块 */
+/* 状态胶囊 */
 .pill {
   display: inline-flex;
   align-items: center;
@@ -451,48 +422,104 @@ onUnmounted(() => { if (timer) clearInterval(timer); });
   font-size: 12px;
   font-weight: 600;
   line-height: 20px;
-  background: #e3f1ff;
-  color: #2a6fd6;
+  background: var(--brand-light);
+  color: var(--brand);
 }
 .pill::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-.pill.online { background: #e3f1ff; color: #2a6fd6; }
+.pill.online { background: var(--brand-light); color: var(--brand); }
 .pill.connecting { background: #ffefb0; color: #8a6d1f; }
 .pill.error { background: #ffe8e6; color: #c0392b; }
-.pill.off { background: #eef3f8; color: #5f7c99; }
-.pill.count { background: #f2f8ff; color: #2a6fd6; }
+.pill.off { background: var(--page); color: var(--muted); }
+.pill.count { background: var(--brand-light); color: var(--brand); }
 
-/* 服务器条目：浅蓝渐变卡，跟模板目录行一致 */
+/* 服务器条目 */
 .srv {
-  border: 1px solid #e3f1ff;
+  border: 1px solid var(--brand-light);
   border-radius: 12px;
   padding: 12px 14px;
   margin: 12px 0;
-  background: linear-gradient(100deg, #f2f8ff 0%, #ffffff 62%);
+  background: linear-gradient(100deg, var(--page) 0%, var(--surface) 62%);
 }
 .srv-head { margin-top: 0; }
 .card-style { margin-top: 12px; }
 
-/* 日志：浅蓝底 + 深蓝字 */
+/* 日志 */
 .logs {
   max-height: 330px;
   overflow: auto;
   font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
   font-size: 12px;
   line-height: 1.75;
-  background: #f2f8ff;
-  border: 1px solid #e3f1ff;
+  background: var(--page);
+  border: 1px solid var(--brand-light);
   border-radius: 12px;
   padding: 10px 12px;
-  color: #14304d;
+  color: var(--text);
 }
 .logline.warn { color: #8a6d1f; }
 .logline.error { color: #c0392b; }
-.clock { color: #a9bfd4; margin-right: 6px; }
+.clock { color: var(--muted); margin-right: 6px; }
 
 /* TDesign 组件贴合主题 */
 .block :deep(.t-button--theme-primary) { border-radius: 999px; box-shadow: 0 4px 12px rgba(42, 111, 214, 0.22); }
-.block :deep(.t-button--variant-outline) { border-radius: 999px; border-color: #a9bfd4; color: #2a6fd6; }
+.block :deep(.t-button--variant-outline) { border-radius: 999px; border-color: var(--line); color: var(--brand); }
 .block :deep(.t-input), .block :deep(.t-select), .block :deep(.t-input-number) { border-radius: 10px; }
-.block :deep(.t-input:hover), .block :deep(.t-select:hover) { border-color: #a9bfd4; }
-.block :deep(.t-input--focused), .block :deep(.t-is-focused) { border-color: #2a6fd6; box-shadow: 0 0 0 2px #e3f1ff; }
+.block :deep(.t-input:hover), .block :deep(.t-select:hover) { border-color: var(--line); }
+.block :deep(.t-input--focused), .block :deep(.t-is-focused) { border-color: var(--brand); box-shadow: 0 0 0 2px var(--brand-light); }
+</style>
+
+/* ===== 暗色模式（跟随宿主 [theme-mode=dark]；独立不加 scoped，避免选择器被编译改坏） ===== */
+<style>
+[theme-mode='dark'] .mslx-page {
+  --brand: #4f9bff;
+  --brand-light: #1e2b40;
+  --surface: #1b2230;
+  --page: #141a24;
+  --text: #e6edf6;
+  --muted: #93a6bf;
+  --line: #2c374a;
+  color: var(--text);
+}
+
+[theme-mode='dark'] .mslx-page .block {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+[theme-mode='dark'] .mslx-page .block .t-card__title { color: var(--text); }
+
+[theme-mode='dark'] .mslx-page .field label,
+[theme-mode='dark'] .mslx-page .muted,
+[theme-mode='dark'] .mslx-page .clock { color: var(--muted); }
+
+[theme-mode='dark'] .mslx-page .srv {
+  background: linear-gradient(100deg, #161d2a 0%, var(--surface) 62%);
+  border-color: var(--line);
+}
+[theme-mode='dark'] .mslx-page .logs {
+  background: var(--page);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+/* 状态胶囊暗色 */
+[theme-mode='dark'] .mslx-page .pill.online,
+[theme-mode='dark'] .mslx-page .pill.count { background: var(--brand-light); color: #6fb0ff; }
+[theme-mode='dark'] .mslx-page .pill.off { background: var(--page); color: var(--muted); }
+[theme-mode='dark'] .mslx-page .pill.connecting { background: #332c17; color: #ffd979; }
+[theme-mode='dark'] .mslx-page .pill.error { background: #3a1b20; color: #ff8d96; }
+
+/* TDesign 输入 / 下拉暗色 */
+[theme-mode='dark'] .mslx-page .t-input__inner,
+[theme-mode='dark'] .mslx-page .t-select__single,
+[theme-mode='dark'] .mslx-page .t-input-number__wrap {
+  background: var(--page);
+  border-color: var(--line);
+  color: var(--text);
+}
+[theme-mode='dark'] .mslx-page .t-input__placeholder,
+[theme-mode='dark'] .mslx-page .t-select__placeholder { color: #5f7288; }
+[theme-mode='dark'] .mslx-page .t-button--variant-outline { border-color: var(--line); color: #6fb0ff; }
+[theme-mode='dark'] .mslx-page .t-checkbox__label,
+[theme-mode='dark'] .mslx-page .t-radio__label { color: var(--text); }
 </style>

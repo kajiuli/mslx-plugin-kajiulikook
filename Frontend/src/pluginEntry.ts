@@ -12,20 +12,20 @@ import './style.css';
 // 所以每次改前端都必须同时改这里的 version，否则浏览器会继续用缓存的旧包。
 export const pluginConfig = {
   name: 'KajiuliKookPlugin',
-  version: '1.0.7',
+  version: '1.0.8',
 
   routes: [
     {
       path: '/kajiuli-kook',
       name: 'KajiuliKookBase',
       component: 'HOST_LAYOUT',
-      meta: { title: 'KOOK 互通', icon: 'chat', hidden: true, roleCode: ['admin', 'user'] },
+      meta: { title: 'KOOK Bot', icon: 'chat', hidden: true, roleCode: ['admin', 'user'] },
       children: [
         {
           path: '',
           name: 'KajiuliKook',
           component: KookShell,
-          meta: { title: 'KOOK 互通', icon: 'chat', hidden: true, roleCode: ['admin', 'user'] },
+          meta: { title: 'KOOK Bot', icon: 'chat', hidden: true, roleCode: ['admin', 'user'] },
         },
       ],
     },
